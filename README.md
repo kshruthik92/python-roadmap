@@ -1,0 +1,1 @@
+This repo is my personal Python notes, a roadmap to AI/ML journey
