@@ -6,4 +6,7 @@ for fruit in fruits:
 
 for fruit,count in count_fruits.items():
     print (fruit,count_fruits[fruit])
-    
+
+print (count_fruits.get("grape",0))
+for f in fruits:
+    print (f)
